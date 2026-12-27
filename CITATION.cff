@@ -9,5 +9,5 @@ authors:
 version: "1.0.0"
 date-released: "2026-01-01"   # REPLACE with the release date
 license: MIT
-repository-code: "https://github.com/REPLACE-USER/adversarial-spectrum-sensing"
+repository-code: "https://github.com/zaharadeenccna/adversarial-spectrum-sensing"
 # doi: "10.5281/zenodo.XXXXXXX"   # add after creating the Zenodo release
