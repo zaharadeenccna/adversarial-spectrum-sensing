@@ -1,0 +1,47 @@
+{
+ "seed": 5,
+ "settings": {
+  "seed": 5,
+  "out": "results",
+  "channels": [
+   "awgn",
+   "rayleigh",
+   "rician"
+  ],
+  "snrs": [
+   -20,
+   -16,
+   -12,
+   -8,
+   -4,
+   0
+  ],
+  "attack_snr": -10,
+  "psrs": [
+   -20,
+   -15,
+   -10,
+   -5,
+   0,
+   5,
+   10
+  ],
+  "n": 500,
+  "ntrain": 30000,
+  "epochs": 15,
+  "T": 20,
+  "S": 16,
+  "Td": 20.0,
+  "defence": 1,
+  "defence_channel": "rayleigh",
+  "quick": false
+ },
+ "device": "cpu",
+ "gpu": null,
+ "python": "3.14.11",
+ "torch": "2.15.0+cpu",
+ "numpy": "2.5.5",
+ "scipy": "1.18.1",
+ "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+ "runtime_min": 346.1867224216461
+}
