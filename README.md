@@ -2,7 +2,7 @@
 
 Simulation code, per-seed results and analysis scripts for the paper
 **"Adversarial Robustness of Deep Learning-Based Spectrum Sensing under Fading Channels and Power-Constrained Attacks:
-A Cross-Channel Performance and Security Evaluation"** (REPLACE: authors, journal, year, DOI once available).
+A Cross-Channel Performance and Security Evaluation"** (manuscript submitted for publication; the full citation and DOI will be added after acceptance).
 
 The study compares CNN and LSTM spectrum sensors with an energy detector (ED) and a classical spectral-ratio detector (SRD)
 over AWGN, Rayleigh and Rician channels, under six power-constrained attacks (FGSM-D, PGD-D, PGD-OTA, UPGD-noCh,
