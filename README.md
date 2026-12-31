@@ -78,7 +78,7 @@ interfere with real spectrum users.
 
 ## AI assistance
 
-Parts of this code that were not able to run were detected by an AI assistant. The authors reviewed
+Parts of this code that were not able to run successfully were detected and re-run by AI assistant giudance. The authors reviewed
 and tested the code and take responsibility for it.
 
 ## Licence and citation
